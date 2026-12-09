@@ -1,20 +1,20 @@
 class Nudge < Formula
   desc "A coding agent for your terminal and on the go"
   homepage "https://github.com/nuudge/nudge"
-  version "0.8.0"
+  version "0.8.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/nuudge/nudge/releases/download/v0.8.0/nudge-aarch64-apple-darwin"
-      sha256 "fd899f1545d4940502a8bcdcfc1ccadce8826958992295ffd0d20ef858080185"
+      url "https://github.com/nuudge/nudge/releases/download/v0.8.1/nudge-aarch64-apple-darwin"
+      sha256 "9aad8b7964bcf4f20d7af3b9508ac3ed979ea28fdf19f964e9a659598b2536ae"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/nuudge/nudge/releases/download/v0.8.0/nudge-x86_64-unknown-linux-gnu"
-      sha256 "57b711f58cc3f56c058b5db2e53f7d795cbb3630db502daf2332392e51424d04"
+      url "https://github.com/nuudge/nudge/releases/download/v0.8.1/nudge-x86_64-unknown-linux-gnu"
+      sha256 "9a03c2790dacc8760991f17b79a121dc51731c235439c3dc2ac390785c5d50de"
     end
   end
 
@@ -30,6 +30,6 @@ class Nudge < Formula
   end
 
   test do
-    assert_match "0.8.0", shell_output("#{bin}/nudge --version")
+    assert_match "0.8.1", shell_output("#{bin}/nudge --version")
   end
 end
